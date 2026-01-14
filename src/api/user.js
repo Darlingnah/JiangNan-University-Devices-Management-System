@@ -54,5 +54,6 @@ export const userApi = {
   {
     return api.get(`/SubUser/${id}`)
   }
+  
 }
 

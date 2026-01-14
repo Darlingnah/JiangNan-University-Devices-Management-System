@@ -35,9 +35,9 @@
         <el-card class="notice-card" shadow="hover">
           <template #header><div class="card-header"><el-icon><Notification /></el-icon>使用须知</div></template>
           <div class="notice-list">
-            <p v-if="user.role === 'STUDENT'">· 您的申请：导师审核 → 管理员审核</p>
+            <p v-if="user.role === 'STUDENT'">· 您的申请：导师审核后管理员审核</p>
             <p v-if="user.role === 'TEACHER'">· 您的申请：管理员直接审核</p>
-            <p v-if="user.role === 'EXTERNAL'">· 您的申请：管理员审核 → 负责人终审</p>
+            <p v-if="user.role === 'EXTERNAL'">· 您的申请：管理员审核后实验室负责人终审</p>
             <p>1. 提前 1-7 天预约，单位 2 小时</p>
             <p>2. 学生需提前与指导教师沟通确认</p>
           </div>
@@ -312,6 +312,10 @@ const handleNavigate=(path)=>{
     {
       router.push({name:'DeviceManage'});
     }
+  else if(path==='profile')
+  {
+    router.push({name:'Profile'});
+  }
   else{
     ElMessage.info(`模块 ${path} 正在集成中...`);
   }

@@ -35,6 +35,11 @@ const router = createRouter({
           name: 'DeviceManage',
           component: DeviceManage,
         },
+        {
+          path: '/profile',
+          name:  'Profile',
+          component: () => import('@/views/pages/Profile.vue') 
+        }
       ]
     },
   ],

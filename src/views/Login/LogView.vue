@@ -44,7 +44,10 @@ const onSubmit = async () => {
         <el-input v-model="form.username" placeholder="请输入用户名" required = "true"/>
         </el-form-item>
         <el-form-item label="密码">
-        <el-input v-model="form.password" placeholder="请输入密码" required = "true"/>
+        <el-input v-model="form.password" 
+        placeholder="请输入密码" 
+        type="password" show-password
+        required = "true"/>
         </el-form-item>
         <el-form-item>
         
